@@ -1,0 +1,6 @@
+{
+  "appId": "com.chakwal.storemeters",
+  "appName": "Store Meters",
+  "webDir": "www",
+  "plugins": { "CapacitorHttp": { "enabled": true } }
+}
